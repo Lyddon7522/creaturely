@@ -40,7 +40,7 @@ class AnimalController extends CommandController {
         await documents.exclusiveFiles(persist);
       }
       if (!ref.mounted) return;
-      if (ref.read(documentStorageProvider.exist)) {
+      if (ref.read(documentStorageProvider.exists)) {
         unawaited(ref.read(attachmentCleanupProvider.notifier).collect());
       }
       ref.read(selectedAnimalProvider.notifier).selectAnimal(animal.id);
