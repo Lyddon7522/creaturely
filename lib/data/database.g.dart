@@ -8549,35 +8549,42 @@ class $$AnimalRowsTableTableManager
                   getPrefetchedDataCallback: (items) async {
                     return [
                       if (identifierRowsRefs)
-                        await $_getPrefetchedData<AnimalEntity, $AnimalRowsTable, IdentifierEntity>(
+                        await $_getPrefetchedDataByColumns<
+                          AnimalEntity,
+                          $AnimalRowsTable,
+                          IdentifierEntity,
+                          $IdentifierRowsTable
+                        >(
                           currentTable: table,
                           referencedTable: $$AnimalRowsTableReferences._identifierRowsRefsTable(db),
                           managerFromTypedResult: (p0) =>
                               $$AnimalRowsTableReferences(db, table, p0).identifierRowsRefs,
-                          referencedItemsForCurrentItem: (item, referencedItems) =>
-                              referencedItems.where((e) => e.animalId == item.id),
+                          currentColumn: 'id',
+                          referencedColumn: 'animal_id',
                           typedResults: items,
                         ),
                       if (respiratorySessionRowsRefs)
-                        await $_getPrefetchedData<
+                        await $_getPrefetchedDataByColumns<
                           AnimalEntity,
                           $AnimalRowsTable,
-                          RespiratorySessionEntity
+                          RespiratorySessionEntity,
+                          $RespiratorySessionRowsTable
                         >(
                           currentTable: table,
                           referencedTable: $$AnimalRowsTableReferences
                               ._respiratorySessionRowsRefsTable(db),
                           managerFromTypedResult: (p0) =>
                               $$AnimalRowsTableReferences(db, table, p0).respiratorySessionRowsRefs,
-                          referencedItemsForCurrentItem: (item, referencedItems) =>
-                              referencedItems.where((e) => e.animalId == item.id),
+                          currentColumn: 'id',
+                          referencedColumn: 'animal_id',
                           typedResults: items,
                         ),
                       if (respiratoryReminderRowsRefs)
-                        await $_getPrefetchedData<
+                        await $_getPrefetchedDataByColumns<
                           AnimalEntity,
                           $AnimalRowsTable,
-                          RespiratoryReminderEntity
+                          RespiratoryReminderEntity,
+                          $RespiratoryReminderRowsTable
                         >(
                           currentTable: table,
                           referencedTable: $$AnimalRowsTableReferences
@@ -8587,15 +8594,16 @@ class $$AnimalRowsTableTableManager
                             table,
                             p0,
                           ).respiratoryReminderRowsRefs,
-                          referencedItemsForCurrentItem: (item, referencedItems) =>
-                              referencedItems.where((e) => e.animalId == item.id),
+                          currentColumn: 'id',
+                          referencedColumn: 'animal_id',
                           typedResults: items,
                         ),
                       if (weightReminderRowsRefs)
-                        await $_getPrefetchedData<
+                        await $_getPrefetchedDataByColumns<
                           AnimalEntity,
                           $AnimalRowsTable,
-                          WeightReminderEntity
+                          WeightReminderEntity,
+                          $WeightReminderRowsTable
                         >(
                           currentTable: table,
                           referencedTable: $$AnimalRowsTableReferences._weightReminderRowsRefsTable(
@@ -8603,50 +8611,62 @@ class $$AnimalRowsTableTableManager
                           ),
                           managerFromTypedResult: (p0) =>
                               $$AnimalRowsTableReferences(db, table, p0).weightReminderRowsRefs,
-                          referencedItemsForCurrentItem: (item, referencedItems) =>
-                              referencedItems.where((e) => e.animalId == item.id),
+                          currentColumn: 'id',
+                          referencedColumn: 'animal_id',
                           typedResults: items,
                         ),
                       if (medicationRowsRefs)
-                        await $_getPrefetchedData<AnimalEntity, $AnimalRowsTable, MedicationEntity>(
+                        await $_getPrefetchedDataByColumns<
+                          AnimalEntity,
+                          $AnimalRowsTable,
+                          MedicationEntity,
+                          $MedicationRowsTable
+                        >(
                           currentTable: table,
                           referencedTable: $$AnimalRowsTableReferences._medicationRowsRefsTable(db),
                           managerFromTypedResult: (p0) =>
                               $$AnimalRowsTableReferences(db, table, p0).medicationRowsRefs,
-                          referencedItemsForCurrentItem: (item, referencedItems) =>
-                              referencedItems.where((e) => e.animalId == item.id),
+                          currentColumn: 'id',
+                          referencedColumn: 'animal_id',
                           typedResults: items,
                         ),
                       if (medicationScheduleRowsRefs)
-                        await $_getPrefetchedData<
+                        await $_getPrefetchedDataByColumns<
                           AnimalEntity,
                           $AnimalRowsTable,
-                          MedicationScheduleEntity
+                          MedicationScheduleEntity,
+                          $MedicationScheduleRowsTable
                         >(
                           currentTable: table,
                           referencedTable: $$AnimalRowsTableReferences
                               ._medicationScheduleRowsRefsTable(db),
                           managerFromTypedResult: (p0) =>
                               $$AnimalRowsTableReferences(db, table, p0).medicationScheduleRowsRefs,
-                          referencedItemsForCurrentItem: (item, referencedItems) =>
-                              referencedItems.where((e) => e.animalId == item.id),
+                          currentColumn: 'id',
+                          referencedColumn: 'animal_id',
                           typedResults: items,
                         ),
                       if (doseLedgerRowsRefs)
-                        await $_getPrefetchedData<AnimalEntity, $AnimalRowsTable, DoseLedgerEntity>(
+                        await $_getPrefetchedDataByColumns<
+                          AnimalEntity,
+                          $AnimalRowsTable,
+                          DoseLedgerEntity,
+                          $DoseLedgerRowsTable
+                        >(
                           currentTable: table,
                           referencedTable: $$AnimalRowsTableReferences._doseLedgerRowsRefsTable(db),
                           managerFromTypedResult: (p0) =>
                               $$AnimalRowsTableReferences(db, table, p0).doseLedgerRowsRefs,
-                          referencedItemsForCurrentItem: (item, referencedItems) =>
-                              referencedItems.where((e) => e.animalId == item.id),
+                          currentColumn: 'id',
+                          referencedColumn: 'animal_id',
                           typedResults: items,
                         ),
                       if (healthRecordRowsRefs)
-                        await $_getPrefetchedData<
+                        await $_getPrefetchedDataByColumns<
                           AnimalEntity,
                           $AnimalRowsTable,
-                          HealthRecordEntity
+                          HealthRecordEntity,
+                          $HealthRecordRowsTable
                         >(
                           currentTable: table,
                           referencedTable: $$AnimalRowsTableReferences._healthRecordRowsRefsTable(
@@ -8654,15 +8674,16 @@ class $$AnimalRowsTableTableManager
                           ),
                           managerFromTypedResult: (p0) =>
                               $$AnimalRowsTableReferences(db, table, p0).healthRecordRowsRefs,
-                          referencedItemsForCurrentItem: (item, referencedItems) =>
-                              referencedItems.where((e) => e.animalId == item.id),
+                          currentColumn: 'id',
+                          referencedColumn: 'animal_id',
                           typedResults: items,
                         ),
                       if (careDocumentRowsRefs)
-                        await $_getPrefetchedData<
+                        await $_getPrefetchedDataByColumns<
                           AnimalEntity,
                           $AnimalRowsTable,
-                          CareDocumentEntity
+                          CareDocumentEntity,
+                          $CareDocumentRowsTable
                         >(
                           currentTable: table,
                           referencedTable: $$AnimalRowsTableReferences._careDocumentRowsRefsTable(
@@ -8670,8 +8691,8 @@ class $$AnimalRowsTableTableManager
                           ),
                           managerFromTypedResult: (p0) =>
                               $$AnimalRowsTableReferences(db, table, p0).careDocumentRowsRefs,
-                          referencedItemsForCurrentItem: (item, referencedItems) =>
-                              referencedItems.where((e) => e.animalId == item.id),
+                          currentColumn: 'id',
+                          referencedColumn: 'animal_id',
                           typedResults: items,
                         ),
                     ];
@@ -10857,10 +10878,11 @@ class $$MedicationRowsTableTableManager
                   getPrefetchedDataCallback: (items) async {
                     return [
                       if (medicationScheduleRowsRefs)
-                        await $_getPrefetchedData<
+                        await $_getPrefetchedDataByColumns<
                           MedicationEntity,
                           $MedicationRowsTable,
-                          MedicationScheduleEntity
+                          MedicationScheduleEntity,
+                          $MedicationScheduleRowsTable
                         >(
                           currentTable: table,
                           referencedTable: $$MedicationRowsTableReferences
@@ -10870,15 +10892,16 @@ class $$MedicationRowsTableTableManager
                             table,
                             p0,
                           ).medicationScheduleRowsRefs,
-                          referencedItemsForCurrentItem: (item, referencedItems) =>
-                              referencedItems.where((e) => e.medicationId == item.id),
+                          currentColumn: 'id',
+                          referencedColumn: 'medication_id',
                           typedResults: items,
                         ),
                       if (doseLedgerRowsRefs)
-                        await $_getPrefetchedData<
+                        await $_getPrefetchedDataByColumns<
                           MedicationEntity,
                           $MedicationRowsTable,
-                          DoseLedgerEntity
+                          DoseLedgerEntity,
+                          $DoseLedgerRowsTable
                         >(
                           currentTable: table,
                           referencedTable: $$MedicationRowsTableReferences._doseLedgerRowsRefsTable(
@@ -10886,8 +10909,8 @@ class $$MedicationRowsTableTableManager
                           ),
                           managerFromTypedResult: (p0) =>
                               $$MedicationRowsTableReferences(db, table, p0).doseLedgerRowsRefs,
-                          referencedItemsForCurrentItem: (item, referencedItems) =>
-                              referencedItems.where((e) => e.medicationId == item.id),
+                          currentColumn: 'id',
+                          referencedColumn: 'medication_id',
                           typedResults: items,
                         ),
                     ];
@@ -11400,10 +11423,11 @@ class $$MedicationScheduleRowsTableTableManager
                   getPrefetchedDataCallback: (items) async {
                     return [
                       if (doseLedgerRowsRefs)
-                        await $_getPrefetchedData<
+                        await $_getPrefetchedDataByColumns<
                           MedicationScheduleEntity,
                           $MedicationScheduleRowsTable,
-                          DoseLedgerEntity
+                          DoseLedgerEntity,
+                          $DoseLedgerRowsTable
                         >(
                           currentTable: table,
                           referencedTable: $$MedicationScheduleRowsTableReferences
@@ -11413,8 +11437,8 @@ class $$MedicationScheduleRowsTableTableManager
                             table,
                             p0,
                           ).doseLedgerRowsRefs,
-                          referencedItemsForCurrentItem: (item, referencedItems) =>
-                              referencedItems.where((e) => e.scheduleId == item.id),
+                          currentColumn: 'id',
+                          referencedColumn: 'schedule_id',
                           typedResults: items,
                         ),
                     ];
