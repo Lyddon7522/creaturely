@@ -16,6 +16,16 @@ updates:
       default-days: 7
     open-pull-requests-limit: 3
     groups:
+      # First match wins. Review generated database changes separately.
+      dart-codegen:
+        patterns:
+          - "build_runner"
+          - "drift"
+          - "drift_dev"
+          - "drift_flutter"
+        update-types:
+          - "minor"
+          - "patch"
       dart-minor-patch:
         patterns:
           - "*"
@@ -30,7 +40,7 @@ updates:
     schedule:
       interval: "weekly"
       day: "monday"
-      time: "09:00"
+      time: "10:00"
       timezone: "America/Chicago"
     cooldown:
       default-days: 7
@@ -50,7 +60,7 @@ updates:
     schedule:
       interval: "weekly"
       day: "monday"
-      time: "09:00"
+      time: "11:00"
       timezone: "America/Chicago"
     cooldown:
       default-days: 7
@@ -70,7 +80,7 @@ updates:
     schedule:
       interval: "weekly"
       day: "monday"
-      time: "09:00"
+      time: "12:00"
       timezone: "America/Chicago"
     cooldown:
       default-days: 7
@@ -90,7 +100,7 @@ updates:
     schedule:
       interval: "weekly"
       day: "monday"
-      time: "09:00"
+      time: "13:00"
       timezone: "America/Chicago"
     cooldown:
       default-days: 7

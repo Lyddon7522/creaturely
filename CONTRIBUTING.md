@@ -42,6 +42,12 @@ flutter test integration_test/creaturely_journey_test.dart
 If a table, ARB file, or icon-generation rule changes, commit its regenerated
 artifacts. CI reruns generation and fails when the checkout is not reproducible.
 
+When upgrading Flutter, update the Flutter upper bound in `pubspec.yaml` alongside
+the CI and release workflow versions. Dependabot uses that bound to select the
+SDK that resolves `pubspec.lock`. For `dart-codegen` PRs, check that Drift and
+its generator work together, run the generation and formatting steps above,
+and commit any changes to `lib/data/database.g.dart` on the PR branch.
+
 Run at least one relevant platform build:
 
 ```sh
